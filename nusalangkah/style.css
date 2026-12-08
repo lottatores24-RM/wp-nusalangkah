@@ -1,0 +1,17 @@
+/*
+Theme Name: Nusa Langkah
+Theme URI: https://github.com/lottatores24-RM/wp-nusalangkah
+Author: Riki Hamdan Sucipto
+Author URI: https://github.com/lottatores24-RM
+Description: Tema WordPress custom untuk agen tour & travel: katalog paket wisata (custom post type + meta box), filter destinasi & harga, form permintaan penawaran yang aman (nonce, sanitasi, honeypot, rate limit), testimoni, SEO (Open Graph + JSON-LD), dan tanpa jQuery. Dibuat sebagai proyek portofolio; brand "Nusa Langkah" fiktif.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.9
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: nusalangkah
+Tags: travel, custom-menu, featured-images, translation-ready, one-column
+*/
+
+/* Gaya utama ada di assets/css/main.css (di-enqueue lewat functions.php). */

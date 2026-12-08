@@ -1,0 +1,7 @@
+AKSES_LOKAL.txt
+PANDUAN_INTERVIEW.md
+tools/images/
+tools/apache/*.log
+tools/apache/*.pid
+__pycache__/
+.claude/
