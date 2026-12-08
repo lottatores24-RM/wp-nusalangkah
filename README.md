@@ -2,6 +2,12 @@
 
 ![Cover](docs/cover.png)
 
+<p align="center">
+  <a href="https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/blueprint.json"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-WordPress%20Playground-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Live Demo"></a>
+</p>
+
+> **Live demo:** WordPress asli berjalan langsung di browser lewat [WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/blueprint.json), lengkap dengan tema, 9 paket, gambar, form, dan filter. Pemuatan pertama ±20–40 detik. Anda otomatis masuk sebagai admin, jadi bisa membuka **Paket Wisata**, meta box, dan **Permintaan Masuk** di dashboard. Data kembali ke awal setiap kali link dibuka. Konfigurasinya ada di [`blueprint.json`](blueprint.json).
+
 Tema WordPress yang saya tulis dari nol (tanpa page builder, tanpa tema induk) untuk sebuah agen tour & travel. Admin bisa mengelola **paket wisata** lengkap dengan harga, durasi, dan itinerary langsung dari dashboard WordPress. Pengunjung bisa memfilter paket dan mengirim **permintaan penawaran** lewat form yang aman.
 
 > "Nusa Langkah" adalah brand **fiktif** untuk portofolio. Gambar destinasi **dibuat dengan AI (ChatGPT & Gemini)** dari prompt di [`docs/prompt-gambar-chatgpt.md`](docs/prompt-gambar-chatgpt.md), jadi bukan foto milik orang lain dan bukan foto asli lokasi.

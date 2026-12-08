@@ -1,0 +1,55 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Nusa Langkah: demo tema WordPress tour & travel",
+		"author": "lottatores24-RM",
+		"description": "Memasang tema Nusa Langkah, mengisi 9 paket wisata, destinasi, testimoni, artikel, dan gambar demo."
+	},
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Nusa Langkah Tour & Travel",
+				"timezone_string": "Asia/Jakarta",
+				"permalink_structure": "/%postname%/"
+			}
+		},
+		{
+			"step": "installTheme",
+			"themeData": {
+				"resource": "url",
+				"url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/dist/nusalangkah.zip"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{ "step": "mkdir", "path": "/tmp/nl" },
+		{ "step": "mkdir", "path": "/tmp/nl/images-ai" },
+		{ "step": "writeFile", "path": "/tmp/nl/apply_ai_images.php", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/apply_ai_images.php" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/hero-jogja.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/hero-jogja.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/borobudur.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/borobudur.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/prambanan.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/prambanan.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/merapi.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/merapi.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/gunungkidul.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/gunungkidul.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/dieng.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/dieng.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/bromo.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/bromo.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/malang.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/malang.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/bali.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/bali.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/ubud.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/ubud.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/lombok.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/lombok.jpg" } },
+		{ "step": "writeFile", "path": "/tmp/nl/images-ai/malioboro.jpg", "data": { "resource": "url", "url": "https://raw.githubusercontent.com/lottatores24-RM/wp-nusalangkah/main/tools/images-ai/malioboro.jpg" } },
+		{ "step": "wp-cli", "command": "wp nusalangkah seed" },
+		{ "step": "wp-cli", "command": "wp eval-file /tmp/nl/apply_ai_images.php /tmp/nl/images-ai" },
+		{ "step": "wp-cli", "command": "wp rewrite flush" }
+	]
+}
