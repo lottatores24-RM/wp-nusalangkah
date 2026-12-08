@@ -4,7 +4,7 @@
 
 Tema WordPress yang saya tulis dari nol (tanpa page builder, tanpa tema induk) untuk sebuah agen tour & travel. Admin bisa mengelola **paket wisata** lengkap dengan harga, durasi, dan itinerary langsung dari dashboard WordPress. Pengunjung bisa memfilter paket dan mengirim **permintaan penawaran** lewat form yang aman.
 
-> "Nusa Langkah" adalah brand **fiktif** untuk portofolio. Gambar destinasi **dibuat dengan AI (ChatGPT)** dari prompt di [`docs/prompt-gambar-chatgpt.md`](docs/prompt-gambar-chatgpt.md), jadi bukan foto milik orang lain dan bukan foto asli lokasi.
+> "Nusa Langkah" adalah brand **fiktif** untuk portofolio. Gambar destinasi **dibuat dengan AI (ChatGPT & Gemini)** dari prompt di [`docs/prompt-gambar-chatgpt.md`](docs/prompt-gambar-chatgpt.md), jadi bukan foto milik orang lain dan bukan foto asli lokasi.
 
 ## Fitur
 
@@ -38,7 +38,7 @@ nusalangkah/                 ← folder tema (yang di-upload ke WordPress)
 ├── template-parts/          ← kartu paket, kartu artikel, form, header halaman
 └── assets/css/main.css, assets/js/main.js
 tools/
-├── images-ai/               ← gambar destinasi hasil AI (1536×1024)
+├── images-ai/               ← 12 gambar destinasi hasil AI (ChatGPT 1536×1024, Gemini 1248×832)
 ├── apply_ai_images.php      ← pasang gambar ke paket, destinasi, artikel, hero
 ├── generate_images.py       ← ilustrasi cadangan (SVG → JPG), versi awal
 ├── screenshot.py            ← screenshot desktop & mobile otomatis

@@ -1,4 +1,6 @@
-# Prompt gambar ChatGPT untuk tema Nusa Langkah
+# Prompt gambar AI untuk tema Nusa Langkah
+
+Dipakai di ChatGPT (hero-jogja, borobudur, prambanan, merapi, gunungkidul, dieng, bromo) dan Gemini (malang, bali, ubud, lombok, malioboro).
 
 Semua gambar **landscape 3:2 (1536×1024)**, foto realistis, tanpa teks/watermark/logo.
 Simpan dengan nama file persis seperti di judul (JPG/PNG), lalu taruh di `tools/images-ai/`.

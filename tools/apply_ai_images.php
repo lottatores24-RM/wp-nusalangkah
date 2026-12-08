@@ -112,7 +112,7 @@ $terms = array(
 	'yogyakarta'  => 'prambanan',
 	'jawa-tengah' => 'borobudur',
 	'jawa-timur'  => 'bromo',
-	'bali'        => 'bali',
+	'bali'        => 'ubud',
 	'lombok'      => 'lombok',
 );
 foreach ( $terms as $slug => $img ) {
