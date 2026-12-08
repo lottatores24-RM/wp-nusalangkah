@@ -4,7 +4,7 @@
 
 Tema WordPress yang saya tulis dari nol (tanpa page builder, tanpa tema induk) untuk sebuah agen tour & travel. Admin bisa mengelola **paket wisata** lengkap dengan harga, durasi, dan itinerary langsung dari dashboard WordPress. Pengunjung bisa memfilter paket dan mengirim **permintaan penawaran** lewat form yang aman.
 
-> "Nusa Langkah" adalah brand **fiktif** untuk portofolio. Semua ilustrasi dibuat dari kode (`tools/generate_images.py`), bukan foto milik orang lain.
+> "Nusa Langkah" adalah brand **fiktif** untuk portofolio. Gambar destinasi **dibuat dengan AI (ChatGPT)** dari prompt di [`docs/prompt-gambar-chatgpt.md`](docs/prompt-gambar-chatgpt.md), jadi bukan foto milik orang lain dan bukan foto asli lokasi.
 
 ## Fitur
 
@@ -38,7 +38,9 @@ nusalangkah/                 ← folder tema (yang di-upload ke WordPress)
 ├── template-parts/          ← kartu paket, kartu artikel, form, header halaman
 └── assets/css/main.css, assets/js/main.js
 tools/
-├── generate_images.py       ← ilustrasi destinasi (SVG → JPG)
+├── images-ai/               ← gambar destinasi hasil AI (1536×1024)
+├── apply_ai_images.php      ← pasang gambar ke paket, destinasi, artikel, hero
+├── generate_images.py       ← ilustrasi cadangan (SVG → JPG), versi awal
 ├── screenshot.py            ← screenshot desktop & mobile otomatis
 └── apache/                  ← konfigurasi Apache lokal (Laragon)
 docs/screenshots/            ← hasil screenshot semua halaman
@@ -49,9 +51,10 @@ docs/screenshots/            ← hasil screenshot semua halaman
 1. Upload `dist/nusalangkah.zip` lewat **Tampilan → Tema → Tambah Baru → Unggah Tema**, lalu aktifkan.
 2. (Opsional) Isi konten demo dengan WP-CLI:
    ```bash
-   python tools/generate_images.py
-   wp nusalangkah seed --images=tools/images
+   wp nusalangkah seed
+   wp eval-file tools/apply_ai_images.php tools/images-ai
    ```
+   Skrip kedua memasang gambar dari `tools/images-ai/`. Paket yang gambarnya belum ada otomatis dijadikan draft.
 3. Atur nomor WhatsApp & kontak di **Tampilan → Sesuaikan → Nusa Langkah: Kontak & Hero**.
 
 Kebutuhan: WordPress 6.4+ dan PHP 8.1+.

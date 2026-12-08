@@ -429,3 +429,12 @@ p { margin: 0 0 1em; }
 .header-cta { white-space: nowrap; }
 @media (max-width: 1079px) { .header-cta { align-self: flex-start; } .main-nav { max-height: calc(100svh - var(--header-h)); overflow-y: auto; } }
 @media (max-width: 420px) { .brand-text strong { font-size: 1.08rem; } }
+
+/* Grid destinasi saat hanya ada 3 atau 4 destinasi aktif */
+@media (min-width: 900px) {
+	.dest-grid:has(> :nth-child(3):last-child) { grid-template-columns: 2fr 1fr; }
+	.dest-grid:has(> :nth-child(3):last-child) .dest-card-lg { grid-column: span 1; }
+	.dest-grid:has(> :nth-child(4):last-child) { grid-template-columns: 2fr 1fr 1fr; }
+	.dest-grid:has(> :nth-child(4):last-child) .dest-card-lg { grid-column: span 1; }
+	.dest-grid:has(> :nth-child(4):last-child) > :nth-child(4) { grid-column: span 2; }
+}
